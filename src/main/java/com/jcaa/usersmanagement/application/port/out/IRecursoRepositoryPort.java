@@ -1,6 +1,8 @@
 package com.jcaa.usersmanagement.application.port;
 
 import com.jcaa.usersmanagement.domain.model.Recurso;
+import com.jcaa.usersmanagement.infrastructure.adapter.persistence.exception.PersistenceException;
+
 import java.util.List;
 import java.util.Optional;
 
@@ -16,7 +18,7 @@ public interface IRecursoRepositoryPort {
     Optional<Recurso> findById(Integer id);
 
     // Método para traer la lista de todos los recursos (Operación Listar)
-    List<Recurso> findAll();
+    List<Recurso> findAll() throws PersistenceException;
 
     // Método para eliminar físicamente un recurso usando su ID (Operación Eliminar)
     void deleteById(Integer id);
