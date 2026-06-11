@@ -1,6 +1,6 @@
 package com.jcaa.usersmanagement.infrastructure.adapter.persistence.repository;
 
-import com.jcaa.usersmanagement.application.port.IRecursoRepositoryPort;
+import com.jcaa.usersmanagement.application.port.out.IRecursoRepositoryPort;
 import com.jcaa.usersmanagement.domain.model.Recurso;
 import com.jcaa.usersmanagement.infrastructure.adapter.persistence.entity.RecursoEntity;
 import com.jcaa.usersmanagement.infrastructure.adapter.persistence.mapper.RecursoMapper;

@@ -1,4 +1,4 @@
-package com.jcaa.usersmanagement.application.port;
+package com.jcaa.usersmanagement.application.port.out;
 
 import com.jcaa.usersmanagement.domain.model.Recurso;
 import com.jcaa.usersmanagement.infrastructure.adapter.persistence.exception.PersistenceException;

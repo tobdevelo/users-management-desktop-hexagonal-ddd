@@ -12,3 +12,8 @@ public final class ConfigurationException extends RuntimeException {
     return new ConfigurationException(MESSAGE_LOAD, cause);
   }
 }
+
+
+
+
+

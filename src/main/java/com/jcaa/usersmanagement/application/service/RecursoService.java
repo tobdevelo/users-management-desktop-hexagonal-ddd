@@ -1,6 +1,6 @@
 package com.jcaa.usersmanagement.application.service;
 
-import com.jcaa.usersmanagement.application.port.IRecursoRepositoryPort;
+import com.jcaa.usersmanagement.application.port.out.IRecursoRepositoryPort;
 import com.jcaa.usersmanagement.domain.exception.RecursoNotFoundException;
 import com.jcaa.usersmanagement.domain.model.Recurso;
 import java.util.List;
